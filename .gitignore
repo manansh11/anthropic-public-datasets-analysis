@@ -1,0 +1,19 @@
+# Raw and derived datasets (too large for Git; stored locally and/or in Google Drive)
+data/
+
+# Python virtual environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Jupyter and DuckDB artifacts
+.ipynb_checkpoints/
+*.duckdb
+*.duckdb.wal
+
+# OS & local secrets
+.DS_Store
+.env
+.env.*

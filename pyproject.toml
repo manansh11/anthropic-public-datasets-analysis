@@ -1,0 +1,21 @@
+[project]
+name = "anthropic-public-datasets-analysis"
+version = "0.1.0"
+description = "Open-source reproducible Python + DuckDB analysis of Anthropic's public datasets: Your Thoughts on AI (Dec 2026), Anthropic Interviewer (Dec 2025), and Anthropic Economic Index (v1.0, Dec 2026)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "duckdb>=1.1.0",
+    "pyarrow>=17.0.0",
+    "pandas>=2.2.0",
+    "requests>=2.32.0",
+    "tqdm>=4.66.0",
+    "nbformat>=5.10.0",
+    "jupyter>=1.1.0",
+    "ipykernel>=6.29.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

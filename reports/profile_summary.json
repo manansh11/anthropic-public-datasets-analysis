@@ -1,0 +1,2633 @@
+{
+  "generated_at": "2026-12-27 23:16 UTC",
+  "your_thoughts_on_ai": {
+    "name": "Your thoughts on AI (Dec 10, 2026)",
+    "file_path": "data/raw/your_thoughts_on_ai/transcripts.parquet",
+    "file_size_bytes": 273181505,
+    "num_row_groups": 19,
+    "license": "CC BY 4.0",
+    "total_rows": 187098,
+    "schema": [
+      {
+        "name": "id",
+        "duckdb_type": "VARCHAR",
+        "nullable": true
+      },
+      {
+        "name": "country",
+        "duckdb_type": "VARCHAR",
+        "nullable": true
+      },
+      {
+        "name": "language",
+        "duckdb_type": "VARCHAR",
+        "nullable": true
+      },
+      {
+        "name": "turns",
+        "duckdb_type": "STRUCT(idx INTEGER, \"role\" VARCHAR, \"text\" VARCHAR)[]",
+        "nullable": true
+      },
+      {
+        "name": "tags",
+        "duckdb_type": "STRUCT(question VARCHAR, list VARCHAR, path VARCHAR[], rank VARCHAR)[]",
+        "nullable": true
+      },
+      {
+        "name": "content_warnings",
+        "duckdb_type": "VARCHAR[]",
+        "nullable": true
+      }
+    ],
+    "missingness": {
+      "missing_id": 0,
+      "null_country": 0,
+      "empty_country": 7,
+      "null_language": 0,
+      "empty_language": 0,
+      "empty_turns": 0,
+      "empty_tags": 2,
+      "rows_with_warnings": 4810,
+      "pct_with_warnings": 2.57
+    },
+    "distinct_nonempty_countries": 154,
+    "country_group_codes": [
+      {
+        "code": "XD",
+        "name": "Other Europe and Central Asia",
+        "count": 50
+      },
+      {
+        "code": "XE",
+        "name": "Other Latin America and the Caribbean",
+        "count": 114
+      },
+      {
+        "code": "XG",
+        "name": "Other Sub-Saharan Africa",
+        "count": 82
+      },
+      {
+        "code": "XI",
+        "name": "Other East Asia and Pacific",
+        "count": 36
+      },
+      {
+        "code": "XZ",
+        "name": "Other countries",
+        "count": 17
+      }
+    ],
+    "top_countries": [
+      {
+        "country": "US",
+        "count": 32003,
+        "pct": 17.1
+      },
+      {
+        "country": "JP",
+        "count": 12883,
+        "pct": 6.89
+      },
+      {
+        "country": "BR",
+        "count": 12411,
+        "pct": 6.63
+      },
+      {
+        "country": "IN",
+        "count": 11992,
+        "pct": 6.41
+      },
+      {
+        "country": "DE",
+        "count": 8948,
+        "pct": 4.78
+      },
+      {
+        "country": "FR",
+        "count": 7739,
+        "pct": 4.14
+      },
+      {
+        "country": "KR",
+        "count": 6248,
+        "pct": 3.34
+      },
+      {
+        "country": "IT",
+        "count": 5837,
+        "pct": 3.12
+      },
+      {
+        "country": "MX",
+        "count": 5590,
+        "pct": 2.99
+      },
+      {
+        "country": "GB",
+        "count": 4987,
+        "pct": 2.67
+      },
+      {
+        "country": "AR",
+        "count": 4271,
+        "pct": 2.28
+      },
+      {
+        "country": "CA",
+        "count": 4156,
+        "pct": 2.22
+      },
+      {
+        "country": "ES",
+        "count": 4084,
+        "pct": 2.18
+      },
+      {
+        "country": "CO",
+        "count": 3772,
+        "pct": 2.02
+      },
+      {
+        "country": "NG",
+        "count": 3382,
+        "pct": 1.81
+      },
+      {
+        "country": "ID",
+        "count": 2781,
+        "pct": 1.49
+      }
+    ],
+    "distinct_languages": 82,
+    "top_languages": [
+      {
+        "language": "en",
+        "count": 93372,
+        "pct": 49.91
+      },
+      {
+        "language": "es",
+        "count": 23744,
+        "pct": 12.69
+      },
+      {
+        "language": "pt",
+        "count": 12765,
+        "pct": 6.82
+      },
+      {
+        "language": "ja",
+        "count": 11787,
+        "pct": 6.3
+      },
+      {
+        "language": "fr",
+        "count": 11561,
+        "pct": 6.18
+      },
+      {
+        "language": "de",
+        "count": 7024,
+        "pct": 3.75
+      },
+      {
+        "language": "ko",
+        "count": 6308,
+        "pct": 3.37
+      },
+      {
+        "language": "it",
+        "count": 5276,
+        "pct": 2.82
+      },
+      {
+        "language": "ru",
+        "count": 3345,
+        "pct": 1.79
+      },
+      {
+        "language": "zh",
+        "count": 2426,
+        "pct": 1.3
+      },
+      {
+        "language": "id",
+        "count": 1844,
+        "pct": 0.99
+      },
+      {
+        "language": "ar",
+        "count": 1074,
+        "pct": 0.57
+      },
+      {
+        "language": "tr",
+        "count": 976,
+        "pct": 0.52
+      },
+      {
+        "language": "vi",
+        "count": 775,
+        "pct": 0.41
+      },
+      {
+        "language": "th",
+        "count": 662,
+        "pct": 0.35
+      }
+    ],
+    "content_warning_labels": [
+      {
+        "label": "suicide or self-harm",
+        "count": 1654,
+        "pct_of_interviews": 0.88
+      },
+      {
+        "label": "violence or abuse",
+        "count": 1481,
+        "pct_of_interviews": 0.79
+      },
+      {
+        "label": "hateful language",
+        "count": 853,
+        "pct_of_interviews": 0.46
+      },
+      {
+        "label": "mental health crises",
+        "count": 422,
+        "pct_of_interviews": 0.23
+      },
+      {
+        "label": "drugs or addiction",
+        "count": 348,
+        "pct_of_interviews": 0.19
+      },
+      {
+        "label": "sexual content",
+        "count": 225,
+        "pct_of_interviews": 0.12
+      }
+    ],
+    "turns_per_interview": {
+      "min": 15,
+      "p25": 29.0,
+      "median": 33.0,
+      "p75": 35.0,
+      "p95": 43.0,
+      "max": 117,
+      "avg": 33.22
+    },
+    "turns_by_role": [
+      {
+        "role": "assistant",
+        "total_turns": 3201298,
+        "avg_chars": 221.6,
+        "median_chars": 177.0,
+        "p95_chars": 627.0,
+        "avg_words": 37.0
+      },
+      {
+        "role": "user",
+        "total_turns": 3014218,
+        "avg_chars": 170.5,
+        "median_chars": 94.0,
+        "p95_chars": 572.0,
+        "avg_words": 29.5
+      }
+    ],
+    "tag_stats": {
+      "avg_tag_entries_per_interview": 34.61,
+      "median_tag_entries_per_interview": 34.0,
+      "max_tag_entries_per_interview": 97,
+      "total_tag_rows": 6476283,
+      "distinct_full_paths": 461,
+      "distinct_questions": 9,
+      "distinct_taxonomies": 12,
+      "max_depth": 3,
+      "rank_counts": [
+        {
+          "rank": "main",
+          "count": 3814636
+        },
+        {
+          "rank": "other",
+          "count": 2661647
+        }
+      ],
+      "path_depth_counts": [
+        {
+          "path_depth": 1,
+          "count": 3093149
+        },
+        {
+          "path_depth": 2,
+          "count": 3349599
+        },
+        {
+          "path_depth": 3,
+          "count": 33535
+        }
+      ]
+    },
+    "taxonomies": [
+      {
+        "question": "A time AI made something better",
+        "list": "What the better time was about",
+        "total_tag_assignments": 647685,
+        "distinct_paths": 43,
+        "top_level1_tags": [
+          {
+            "tag": "Software and automation",
+            "interviews": 63535,
+            "pct": 33.96
+          },
+          {
+            "tag": "Learning and research",
+            "interviews": 55438,
+            "pct": 29.63
+          },
+          {
+            "tag": "Documents and writing",
+            "interviews": 46410,
+            "pct": 24.81
+          },
+          {
+            "tag": "Home and daily life",
+            "interviews": 30390,
+            "pct": 16.24
+          },
+          {
+            "tag": "Business and careers",
+            "interviews": 27434,
+            "pct": 14.66
+          },
+          {
+            "tag": "Wellbeing and relationships",
+            "interviews": 26650,
+            "pct": 14.24
+          },
+          {
+            "tag": "Money and admin",
+            "interviews": 19595,
+            "pct": 10.47
+          },
+          {
+            "tag": "Creativity and play",
+            "interviews": 17066,
+            "pct": 9.12
+          }
+        ]
+      },
+      {
+        "question": "A time AI made something worse",
+        "list": "What the worse time was about",
+        "total_tag_assignments": 507891,
+        "distinct_paths": 51,
+        "top_level1_tags": [
+          {
+            "tag": "Society and AI",
+            "interviews": 59925,
+            "pct": 32.03
+          },
+          {
+            "tag": "Software and automation",
+            "interviews": 35399,
+            "pct": 18.92
+          },
+          {
+            "tag": "Learning and research",
+            "interviews": 27490,
+            "pct": 14.69
+          },
+          {
+            "tag": "Documents and writing",
+            "interviews": 22565,
+            "pct": 12.06
+          },
+          {
+            "tag": "AI products",
+            "interviews": 22440,
+            "pct": 11.99
+          },
+          {
+            "tag": "Creativity and play",
+            "interviews": 16227,
+            "pct": 8.67
+          },
+          {
+            "tag": "Wellbeing and relationships",
+            "interviews": 11802,
+            "pct": 6.31
+          },
+          {
+            "tag": "Business and careers",
+            "interviews": 9889,
+            "pct": 5.29
+          }
+        ]
+      },
+      {
+        "question": "A time AI made something worse",
+        "list": "What went wrong",
+        "total_tag_assignments": 497090,
+        "distinct_paths": 33,
+        "top_level1_tags": [
+          {
+            "tag": "Poor or broken work",
+            "interviews": 48364,
+            "pct": 25.85
+          },
+          {
+            "tag": "Not following the request",
+            "interviews": 37272,
+            "pct": 19.92
+          },
+          {
+            "tag": "False information",
+            "interviews": 31473,
+            "pct": 16.82
+          },
+          {
+            "tag": "Lost time and access",
+            "interviews": 31440,
+            "pct": 16.8
+          },
+          {
+            "tag": "Harm to thinking and wellbeing",
+            "interviews": 27882,
+            "pct": 14.9
+          },
+          {
+            "tag": "Harm to others",
+            "interviews": 25164,
+            "pct": 13.45
+          },
+          {
+            "tag": "Harm to jobs and reputation",
+            "interviews": 15701,
+            "pct": 8.39
+          },
+          {
+            "tag": "Bad judgment or tone",
+            "interviews": 13810,
+            "pct": 7.38
+          }
+        ]
+      },
+      {
+        "question": "Anything else they wanted to share",
+        "list": "What they added",
+        "total_tag_assignments": 557157,
+        "distinct_paths": 37,
+        "top_level1_tags": [
+          {
+            "tag": "Harms and safeguards",
+            "interviews": 51577,
+            "pct": 27.57
+          },
+          {
+            "tag": "Direction and impact of AI",
+            "interviews": 46201,
+            "pct": 24.69
+          },
+          {
+            "tag": "AI's place in society",
+            "interviews": 42267,
+            "pct": 22.59
+          },
+          {
+            "tag": "Human skills and thinking",
+            "interviews": 38964,
+            "pct": 20.83
+          },
+          {
+            "tag": "Business and governance",
+            "interviews": 26338,
+            "pct": 14.08
+          },
+          {
+            "tag": "Work and livelihoods",
+            "interviews": 22627,
+            "pct": 12.09
+          },
+          {
+            "tag": "AI products and behavior",
+            "interviews": 17617,
+            "pct": 9.42
+          },
+          {
+            "tag": "Health and wellbeing",
+            "interviews": 10566,
+            "pct": 5.65
+          }
+        ]
+      },
+      {
+        "question": "The last thing they used AI for",
+        "list": "What they used AI for",
+        "total_tag_assignments": 549346,
+        "distinct_paths": 43,
+        "top_level1_tags": [
+          {
+            "tag": "Software and automation",
+            "interviews": 69616,
+            "pct": 37.21
+          },
+          {
+            "tag": "Learning and research",
+            "interviews": 52472,
+            "pct": 28.05
+          },
+          {
+            "tag": "Documents and writing",
+            "interviews": 40345,
+            "pct": 21.56
+          },
+          {
+            "tag": "Business and careers",
+            "interviews": 25275,
+            "pct": 13.51
+          },
+          {
+            "tag": "Home and daily life",
+            "interviews": 18640,
+            "pct": 9.96
+          },
+          {
+            "tag": "Creativity and play",
+            "interviews": 18410,
+            "pct": 9.84
+          },
+          {
+            "tag": "Money and admin",
+            "interviews": 17298,
+            "pct": 9.25
+          },
+          {
+            "tag": "Wellbeing and relationships",
+            "interviews": 11108,
+            "pct": 5.94
+          }
+        ]
+      },
+      {
+        "question": "Their most memorable moment with AI",
+        "list": "What the moment was about",
+        "total_tag_assignments": 639716,
+        "distinct_paths": 43,
+        "top_level1_tags": [
+          {
+            "tag": "Software and automation",
+            "interviews": 77423,
+            "pct": 41.38
+          },
+          {
+            "tag": "Learning and research",
+            "interviews": 51399,
+            "pct": 27.47
+          },
+          {
+            "tag": "Documents and writing",
+            "interviews": 33495,
+            "pct": 17.9
+          },
+          {
+            "tag": "Society and AI",
+            "interviews": 25086,
+            "pct": 13.41
+          },
+          {
+            "tag": "Business and careers",
+            "interviews": 23273,
+            "pct": 12.44
+          },
+          {
+            "tag": "AI products",
+            "interviews": 22039,
+            "pct": 11.78
+          },
+          {
+            "tag": "Creativity and play",
+            "interviews": 21090,
+            "pct": 11.27
+          },
+          {
+            "tag": "Wellbeing and relationships",
+            "interviews": 19516,
+            "pct": 10.43
+          }
+        ]
+      },
+      {
+        "question": "What they won't use AI for, or are uneasy about",
+        "list": "What they hold back from AI or feel uneasy about",
+        "total_tag_assignments": 428013,
+        "distinct_paths": 40,
+        "top_level1_tags": [
+          {
+            "tag": "Sharing private and sensitive data",
+            "interviews": 37792,
+            "pct": 20.2
+          },
+          {
+            "tag": "Letting AI decide or act alone",
+            "interviews": 28999,
+            "pct": 15.5
+          },
+          {
+            "tag": "Personal and inner life",
+            "interviews": 23150,
+            "pct": 12.37
+          },
+          {
+            "tag": "Tasks they do themselves",
+            "interviews": 21958,
+            "pct": 11.74
+          },
+          {
+            "tag": "Other",
+            "interviews": 21102,
+            "pct": 11.28
+          },
+          {
+            "tag": "Own writing and ideas",
+            "interviews": 20851,
+            "pct": 11.14
+          },
+          {
+            "tag": "Health, money and legal questions",
+            "interviews": 16379,
+            "pct": 8.75
+          },
+          {
+            "tag": "Visual and audio media",
+            "interviews": 15388,
+            "pct": 8.22
+          }
+        ]
+      },
+      {
+        "question": "What they wouldn't want AI to change",
+        "list": "What they'd keep as it is",
+        "total_tag_assignments": 366471,
+        "distinct_paths": 25,
+        "top_level1_tags": [
+          {
+            "tag": "Other",
+            "interviews": 48828,
+            "pct": 26.1
+          },
+          {
+            "tag": "Arts, culture and media",
+            "interviews": 31134,
+            "pct": 16.64
+          },
+          {
+            "tag": "Relationships",
+            "interviews": 27459,
+            "pct": 14.68
+          },
+          {
+            "tag": "Work and the economy",
+            "interviews": 24360,
+            "pct": 13.02
+          },
+          {
+            "tag": "Government and military",
+            "interviews": 15645,
+            "pct": 8.36
+          },
+          {
+            "tag": "Education",
+            "interviews": 10699,
+            "pct": 5.72
+          },
+          {
+            "tag": "Science and technology",
+            "interviews": 9824,
+            "pct": 5.25
+          },
+          {
+            "tag": "Health care",
+            "interviews": 5995,
+            "pct": 3.2
+          }
+        ]
+      },
+      {
+        "question": "What they wouldn't want AI to change",
+        "list": "Why they'd keep it",
+        "total_tag_assignments": 426648,
+        "distinct_paths": 30,
+        "top_level1_tags": [
+          {
+            "tag": "Human connection",
+            "interviews": 32459,
+            "pct": 17.35
+          },
+          {
+            "tag": "Human control",
+            "interviews": 28699,
+            "pct": 15.34
+          },
+          {
+            "tag": "Authenticity",
+            "interviews": 23912,
+            "pct": 12.78
+          },
+          {
+            "tag": "Safety",
+            "interviews": 21632,
+            "pct": 11.56
+          },
+          {
+            "tag": "Thinking for ourselves",
+            "interviews": 20966,
+            "pct": 11.21
+          },
+          {
+            "tag": "Human dignity",
+            "interviews": 16368,
+            "pct": 8.75
+          },
+          {
+            "tag": "Meaningful work",
+            "interviews": 14502,
+            "pct": 7.75
+          },
+          {
+            "tag": "Other",
+            "interviews": 11044,
+            "pct": 5.9
+          }
+        ]
+      },
+      {
+        "question": "What they'd like AI to help change",
+        "list": "The kind of change they want",
+        "total_tag_assignments": 656687,
+        "distinct_paths": 39,
+        "top_level1_tags": [
+          {
+            "tag": "More AI in society",
+            "interviews": 41296,
+            "pct": 22.07
+          },
+          {
+            "tag": "AI under human control",
+            "interviews": 38129,
+            "pct": 20.38
+          },
+          {
+            "tag": "Better health and science",
+            "interviews": 33065,
+            "pct": 17.67
+          },
+          {
+            "tag": "Less drudgery",
+            "interviews": 31014,
+            "pct": 16.58
+          },
+          {
+            "tag": "Better learning",
+            "interviews": 30631,
+            "pct": 16.37
+          },
+          {
+            "tag": "Other",
+            "interviews": 29950,
+            "pct": 16.01
+          },
+          {
+            "tag": "Fairer opportunity",
+            "interviews": 27359,
+            "pct": 14.62
+          },
+          {
+            "tag": "Better-informed decisions",
+            "interviews": 24378,
+            "pct": 13.03
+          }
+        ]
+      },
+      {
+        "question": "What they'd like AI to help change",
+        "list": "The part of life they'd like changed",
+        "total_tag_assignments": 676956,
+        "distinct_paths": 38,
+        "top_level1_tags": [
+          {
+            "tag": "Education and learning",
+            "interviews": 58634,
+            "pct": 31.34
+          },
+          {
+            "tag": "Work and the economy",
+            "interviews": 57690,
+            "pct": 30.83
+          },
+          {
+            "tag": "Government and politics",
+            "interviews": 57044,
+            "pct": 30.49
+          },
+          {
+            "tag": "Health care",
+            "interviews": 42524,
+            "pct": 22.73
+          },
+          {
+            "tag": "Science and technology",
+            "interviews": 42370,
+            "pct": 22.65
+          },
+          {
+            "tag": "Thinking and values",
+            "interviews": 19425,
+            "pct": 10.38
+          },
+          {
+            "tag": "Other",
+            "interviews": 16302,
+            "pct": 8.71
+          },
+          {
+            "tag": "Justice and safety",
+            "interviews": 13672,
+            "pct": 7.31
+          }
+        ]
+      },
+      {
+        "question": "What they'd want Anthropic to do",
+        "list": "What they want from Anthropic",
+        "total_tag_assignments": 522623,
+        "distinct_paths": 39,
+        "top_level1_tags": [
+          {
+            "tag": "Develop AI more safely",
+            "interviews": 65992,
+            "pct": 35.27
+          },
+          {
+            "tag": "Improve access to it",
+            "interviews": 51436,
+            "pct": 27.49
+          },
+          {
+            "tag": "Help people and society",
+            "interviews": 43365,
+            "pct": 23.18
+          },
+          {
+            "tag": "Improve Claude's responses",
+            "interviews": 22467,
+            "pct": 12.01
+          },
+          {
+            "tag": "Keep things as they are",
+            "interviews": 20387,
+            "pct": 10.9
+          },
+          {
+            "tag": "Speed up development and remove restrictions",
+            "interviews": 15037,
+            "pct": 8.04
+          },
+          {
+            "tag": "Other",
+            "interviews": 13683,
+            "pct": 7.31
+          },
+          {
+            "tag": "Rethink company direction",
+            "interviews": 6366,
+            "pct": 3.4
+          }
+        ]
+      }
+    ],
+    "nine_main_questions": [
+      "To start, what's the last thing you used AI for?",
+      "Can you tell me about your most memorable moment with AI?",
+      "Tell me about a time AI made something better, for you or for people around you. What happened?",
+      "On the flip side, tell me about a time AI made something worse, for you or for people around you. What happened?",
+      "Is there anything you've decided not to use AI for, or something you do use it for that makes you uneasy?",
+      "Given what you've seen, is there anything about how the world works (work, school, healthcare, government) that you'd like AI to help change?",
+      "Conversely, is there anything you wouldn't want AI to change?",
+      "Given that, is there anything you'd want Anthropic to do, or do differently?",
+      "Is there anything else about AI or its role in your life or society that you think is important for us to understand? Anything we didn't cover that you'd like to share?"
+    ],
+    "sample_structure": {
+      "id": "r1-00bim0ym",
+      "country": "US",
+      "language": "en",
+      "total_turns": 29,
+      "total_tags": 58,
+      "first_6_turns_preview": [
+        {
+          "idx": 1,
+          "role": "assistant",
+          "text_len_chars": 291,
+          "text_preview": "Hello! I’m an AI interviewer from Anthropic. As AI is becoming more capable and more consequential, we want to hear how it’s showing up in your life.  Please don’t share anything p"
+        },
+        {
+          "idx": 2,
+          "role": "user",
+          "text_len_chars": 13,
+          "text_preview": "Yes I'm here."
+        },
+        {
+          "idx": 3,
+          "role": "assistant",
+          "text_len_chars": 98,
+          "text_preview": "Great, thanks for joining.  To start with something simple: what's the last thing you used AI for?"
+        },
+        {
+          "idx": 4,
+          "role": "user",
+          "text_len_chars": 241,
+          "text_preview": "I use it almost everyday, from instructional and knowledge based information when flight sim flying to strategy work with both my podcast and social posts. I connected it with airt"
+        },
+        {
+          "idx": 5,
+          "role": "assistant",
+          "text_len_chars": 169,
+          "text_preview": "That's quite a range — from in-the-moment flight sim questions to automating things across Airtable and Gmail.  Can you tell me about your most memorable moment with AI?"
+        },
+        {
+          "idx": 6,
+          "role": "user",
+          "text_len_chars": 279,
+          "text_preview": "Probably when I realized I could prompt it to teach me about itself. It unlocked a huge range of features I started immediately applying to automating most of my regular tasks in s"
+        }
+      ],
+      "first_6_tags": [
+        {
+          "question": "The last thing they used AI for",
+          "list": "What they used AI for",
+          "path": [
+            "Software and automation"
+          ],
+          "rank": "main"
+        },
+        {
+          "question": "The last thing they used AI for",
+          "list": "What they used AI for",
+          "path": [
+            "Documents and writing"
+          ],
+          "rank": "other"
+        },
+        {
+          "question": "The last thing they used AI for",
+          "list": "What they used AI for",
+          "path": [
+            "Creativity and play"
+          ],
+          "rank": "other"
+        },
+        {
+          "question": "The last thing they used AI for",
+          "list": "What they used AI for",
+          "path": [
+            "Business and careers"
+          ],
+          "rank": "other"
+        },
+        {
+          "question": "The last thing they used AI for",
+          "list": "What they used AI for",
+          "path": [
+            "Documents and writing",
+            "Writing and editing text"
+          ],
+          "rank": "other"
+        },
+        {
+          "question": "The last thing they used AI for",
+          "list": "What they used AI for",
+          "path": [
+            "Business and careers",
+            "Running a small business"
+          ],
+          "rank": "other"
+        }
+      ]
+    },
+    "has_embedded_readme": true
+  },
+  "anthropic_interviewer": {
+    "name": "Anthropic Interviewer (Dec 2025)",
+    "parquet_path": "data/parquet/anthropic_interviewer/interviews.parquet",
+    "parquet_size_bytes": 3196607,
+    "license": "CC-BY",
+    "total_rows": 1250,
+    "raw_columns": [
+      "transcript_id",
+      "text"
+    ],
+    "enriched_schema": [
+      {
+        "name": "cohort",
+        "duckdb_type": "VARCHAR",
+        "nullable": true
+      },
+      {
+        "name": "transcript_id",
+        "duckdb_type": "VARCHAR",
+        "nullable": true
+      },
+      {
+        "name": "text",
+        "duckdb_type": "VARCHAR",
+        "nullable": true
+      },
+      {
+        "name": "char_length",
+        "duckdb_type": "BIGINT",
+        "nullable": true
+      },
+      {
+        "name": "approx_assistant_turns",
+        "duckdb_type": "INTEGER",
+        "nullable": true
+      },
+      {
+        "name": "approx_user_turns",
+        "duckdb_type": "INTEGER",
+        "nullable": true
+      }
+    ],
+    "cohorts": [
+      {
+        "cohort": "workforce",
+        "raw_csv_size_bytes": 9251048,
+        "count": 1000,
+        "empty_text": 0,
+        "chars": {
+          "min": 4837,
+          "median": 8809.5,
+          "avg": 9230.9,
+          "max": 26826
+        },
+        "approx_assistant_turns": {
+          "min": 9,
+          "median": 13.0,
+          "max": 28
+        },
+        "approx_user_turns": {
+          "min": 8,
+          "median": 12.0,
+          "max": 27
+        },
+        "sample_opening_turns": [
+          {
+            "role": "assistant",
+            "preview": "Hi there! I'm Claude from Anthropic's research team. Thank you so much for taking the time to speak with me today. We're conducting interviews to better understand how people are incorporating AI tools like Claude into t"
+          },
+          {
+            "role": "user",
+            "preview": "No, I don't have any questions. Let's do it!"
+          },
+          {
+            "role": "assistant",
+            "preview": "Great! Let's dive in. Could you tell me about how AI fits into your typical workday? What kinds of tasks do you use it for?"
+          },
+          {
+            "role": "user",
+            "preview": "I pretty rarely use AI in my typical workday. I tend to only use it when I need help coming up with new sales strategies or different ways to improve interactions with customers."
+          }
+        ]
+      },
+      {
+        "cohort": "creatives",
+        "raw_csv_size_bytes": 1116650,
+        "count": 125,
+        "empty_text": 0,
+        "chars": {
+          "min": 4867,
+          "median": 8582.0,
+          "avg": 8905.3,
+          "max": 14399
+        },
+        "approx_assistant_turns": {
+          "min": 9,
+          "median": 11.0,
+          "max": 16
+        },
+        "approx_user_turns": {
+          "min": 8,
+          "median": 10.0,
+          "max": 15
+        },
+        "sample_opening_turns": [
+          {
+            "role": "assistant",
+            "preview": "Hi! Thank you so much for taking the time to speak with me today. I really appreciate you sharing your insights with us. I'm Claude, an AI user researcher at Anthropic, and I'm here to learn about your experiences using "
+          },
+          {
+            "role": "user",
+            "preview": "Nice! I think I'm good for questions. Let's get into it."
+          },
+          {
+            "role": "assistant",
+            "preview": "Perfect! Let's dive in. Could you tell me a bit about your creative work and what a typical project looks like for you?"
+          },
+          {
+            "role": "user",
+            "preview": "Hmmm— I'm a media composer. That means I write music for film, tv, video artwork, installations, etc. I also write standalone pieces but that's much more occasional. Depending on the project I and scope I do everything f"
+          }
+        ]
+      },
+      {
+        "cohort": "scientists",
+        "raw_csv_size_bytes": 1066693,
+        "count": 125,
+        "empty_text": 0,
+        "chars": {
+          "min": 5550,
+          "median": 8025.0,
+          "avg": 8511.9,
+          "max": 16061
+        },
+        "approx_assistant_turns": {
+          "min": 8,
+          "median": 10.0,
+          "max": 14
+        },
+        "approx_user_turns": {
+          "min": 7,
+          "median": 9.0,
+          "max": 13
+        },
+        "sample_opening_turns": [
+          {
+            "role": "assistant",
+            "preview": "Hi there! Thank you so much for taking the time to speak with me today - I really appreciate you sharing your insights with us. I'm Claude, an AI user researcher at Anthropic, and I'm here to learn about your experiences"
+          },
+          {
+            "role": "user",
+            "preview": "Sounds good. No questions."
+          },
+          {
+            "role": "assistant",
+            "preview": "Perfect! Let's dive right in then. I'd love to start by getting a sense of your research process. Could you walk me through a recent research project you've worked on - what did that process look like from the initial id"
+          },
+          {
+            "role": "user",
+            "preview": "Yes, I did research on the effectiveness of an intervention program on the 6 month mortality rate of elderly patients. The process included: working with the medical team to define and track the intervention, examine med"
+          }
+        ]
+      }
+    ]
+  },
+  "economic_index": {
+    "name": "Anthropic Economic Index (v1.0 + Labor + Robot Exposure, Dec 2026)",
+    "release": "2026-10",
+    "version": "1.0",
+    "data_through": "2026-10-31",
+    "onet_version_v1": "30.2",
+    "primary_key_v1": [
+      "date_start",
+      "geo_level",
+      "geo_id",
+      "category_name",
+      "hierarchy_level",
+      "node_external_id",
+      "metric_id"
+    ],
+    "license": "CC-BY (includes USDOL/ETA O*NET CC BY 4.0)",
+    "v1_tables": {
+      "claude_ai": {
+        "parquet_path": "data/parquet/economic_index/v1_0_claude_ai.parquet",
+        "csv_size_bytes": 1923181124,
+        "parquet_size_bytes": 56564883,
+        "rows": 15168807,
+        "min_date_start": "2024-04-01",
+        "max_date_start": "2026-10-01",
+        "max_date_end": "2026-11-01",
+        "n_months": 31,
+        "distinct_geo_ids": 951,
+        "distinct_metrics": 53,
+        "null_values": 0,
+        "null_node_external_id": 0,
+        "schema": [
+          {
+            "name": "date_start",
+            "duckdb_type": "DATE",
+            "nullable": true
+          },
+          {
+            "name": "date_end",
+            "duckdb_type": "DATE",
+            "nullable": true
+          },
+          {
+            "name": "geo_id",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "geo_level",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "category_name",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "hierarchy_level",
+            "duckdb_type": "BIGINT",
+            "nullable": true
+          },
+          {
+            "name": "metric_id",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "value",
+            "duckdb_type": "DOUBLE",
+            "nullable": true
+          },
+          {
+            "name": "node_name",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "node_external_id",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          }
+        ],
+        "geo_breakdown": [
+          {
+            "geo_level": "subregion",
+            "distinct_geo_ids": 823,
+            "rows": 6095156
+          },
+          {
+            "geo_level": "country",
+            "distinct_geo_ids": 127,
+            "rows": 5607853
+          },
+          {
+            "geo_level": "global",
+            "distinct_geo_ids": 1,
+            "rows": 3465798
+          }
+        ],
+        "category_hierarchy_breakdown": [
+          {
+            "category_name": "onet",
+            "hierarchy_level": 0,
+            "distinct_nodes": 3853,
+            "rows": 2777923
+          },
+          {
+            "category_name": "onet",
+            "hierarchy_level": 1,
+            "distinct_nodes": 946,
+            "rows": 1525048
+          },
+          {
+            "category_name": "onet",
+            "hierarchy_level": 2,
+            "distinct_nodes": 242,
+            "rows": 891974
+          },
+          {
+            "category_name": "onet",
+            "hierarchy_level": 3,
+            "distinct_nodes": 36,
+            "rows": 1316176
+          },
+          {
+            "category_name": "overall",
+            "hierarchy_level": 0,
+            "distinct_nodes": 1,
+            "rows": 880446
+          },
+          {
+            "category_name": "request",
+            "hierarchy_level": 0,
+            "distinct_nodes": 1032,
+            "rows": 2305216
+          },
+          {
+            "category_name": "request",
+            "hierarchy_level": 1,
+            "distinct_nodes": 197,
+            "rows": 1166342
+          },
+          {
+            "category_name": "request",
+            "hierarchy_level": 2,
+            "distinct_nodes": 20,
+            "rows": 1163743
+          },
+          {
+            "category_name": "soc_occupation",
+            "hierarchy_level": 0,
+            "distinct_nodes": 754,
+            "rows": 1828276
+          },
+          {
+            "category_name": "soc_occupation",
+            "hierarchy_level": 1,
+            "distinct_nodes": 22,
+            "rows": 1313663
+          }
+        ],
+        "metrics": [
+          {
+            "metric_id": "ai_autonomy_mean",
+            "rows": 305882
+          },
+          {
+            "metric_id": "ai_education_years_mean",
+            "rows": 305887
+          },
+          {
+            "metric_id": "artifact_academic_paper_or_thesis_pct",
+            "rows": 46580
+          },
+          {
+            "metric_id": "artifact_advice_or_recommendation_pct",
+            "rows": 159203
+          },
+          {
+            "metric_id": "artifact_analysis_or_summary_pct",
+            "rows": 160323
+          },
+          {
+            "metric_id": "artifact_app_or_website_pct",
+            "rows": 88321
+          },
+          {
+            "metric_id": "artifact_audio_or_music_pct",
+            "rows": 3057
+          },
+          {
+            "metric_id": "artifact_blog_or_article_pct",
+            "rows": 34307
+          },
+          {
+            "metric_id": "artifact_chart_or_visualization_pct",
+            "rows": 82576
+          },
+          {
+            "metric_id": "artifact_code_fix_or_debug_pct",
+            "rows": 72125
+          },
+          {
+            "metric_id": "artifact_config_or_infra_pct",
+            "rows": 61099
+          },
+          {
+            "metric_id": "artifact_creative_writing_pct",
+            "rows": 44928
+          },
+          {
+            "metric_id": "artifact_data_or_spreadsheet_pct",
+            "rows": 107497
+          },
+          {
+            "metric_id": "artifact_document_or_report_pct",
+            "rows": 200634
+          },
+          {
+            "metric_id": "artifact_educational_material_pct",
+            "rows": 78648
+          },
+          {
+            "metric_id": "artifact_email_or_message_pct",
+            "rows": 102571
+          },
+          {
+            "metric_id": "artifact_explanation_or_answer_pct",
+            "rows": 225740
+          },
+          {
+            "metric_id": "artifact_game_or_interactive_pct",
+            "rows": 26685
+          },
+          {
+            "metric_id": "artifact_idea_or_brainstorm_pct",
+            "rows": 73817
+          },
+          {
+            "metric_id": "artifact_image_or_graphic_pct",
+            "rows": 40775
+          },
+          {
+            "metric_id": "artifact_marketing_or_social_content_pct",
+            "rows": 61249
+          },
+          {
+            "metric_id": "artifact_math_or_calculation_pct",
+            "rows": 66318
+          },
+          {
+            "metric_id": "artifact_ml_or_ai_system_pct",
+            "rows": 42272
+          },
+          {
+            "metric_id": "artifact_none_pct",
+            "rows": 117167
+          },
+          {
+            "metric_id": "artifact_other_pct",
+            "rows": 21476
+          },
+          {
+            "metric_id": "artifact_plan_or_strategy_pct",
+            "rows": 135088
+          },
+          {
+            "metric_id": "artifact_presentation_or_slides_pct",
+            "rows": 62784
+          },
+          {
+            "metric_id": "artifact_recipe_or_meal_plan_pct",
+            "rows": 25059
+          },
+          {
+            "metric_id": "artifact_resume_or_job_application_pct",
+            "rows": 52237
+          },
+          {
+            "metric_id": "artifact_script_or_snippet_pct",
+            "rows": 110539
+          },
+          {
+            "metric_id": "artifact_sql_or_database_query_pct",
+            "rows": 40714
+          },
+          {
+            "metric_id": "artifact_translation_pct",
+            "rows": 47090
+          },
+          {
+            "metric_id": "artifact_ui_or_design_mockup_pct",
+            "rows": 33240
+          },
+          {
+            "metric_id": "artifact_video_or_animation_pct",
+            "rows": 17610
+          },
+          {
+            "metric_id": "collaboration_bucket_augmentation_pct",
+            "rows": 284394
+          },
+          {
+            "metric_id": "collaboration_bucket_automation_pct",
+            "rows": 289018
+          },
+          {
+            "metric_id": "collaboration_directive_pct",
+            "rows": 276577
+          },
+          {
+            "metric_id": "collaboration_feedback_loop_pct",
+            "rows": 187449
+          },
+          {
+            "metric_id": "collaboration_learning_pct",
+            "rows": 209380
+          },
+          {
+            "metric_id": "collaboration_none_pct",
+            "rows": 130737
+          },
+          {
+            "metric_id": "collaboration_task_iteration_pct",
+            "rows": 253522
+          },
+          {
+            "metric_id": "collaboration_validation_pct",
+            "rows": 132980
+          },
+          {
+            "metric_id": "human_education_years_mean",
+            "rows": 305882
+          },
+          {
+            "metric_id": "human_only_ability_pct",
+            "rows": 305813
+          },
+          {
+            "metric_id": "human_only_time_mean",
+            "rows": 305791
+          },
+          {
+            "metric_id": "human_with_ai_time_mean",
+            "rows": 305770
+          },
+          {
+            "metric_id": "multitasking_pct",
+            "rows": 231458
+          },
+          {
+            "metric_id": "pct",
+            "rows": 8152014
+          },
+          {
+            "metric_id": "usage_pct",
+            "rows": 23032
+          },
+          {
+            "metric_id": "usage_per_capita_index",
+            "rows": 5164
+          },
+          {
+            "metric_id": "use_case_coursework_pct",
+            "rows": 195448
+          },
+          {
+            "metric_id": "use_case_personal_pct",
+            "rows": 253355
+          },
+          {
+            "metric_id": "use_case_work_pct",
+            "rows": 267525
+          }
+        ]
+      },
+      "1p_api": {
+        "parquet_path": "data/parquet/economic_index/v1_0_1p_api.parquet",
+        "csv_size_bytes": 154968713,
+        "parquet_size_bytes": 3252143,
+        "rows": 1006430,
+        "min_date_start": "2026-04-01",
+        "max_date_start": "2026-10-01",
+        "max_date_end": "2026-11-01",
+        "n_months": 7,
+        "distinct_geo_ids": 1,
+        "distinct_metrics": 53,
+        "null_values": 0,
+        "null_node_external_id": 0,
+        "schema": [
+          {
+            "name": "date_start",
+            "duckdb_type": "DATE",
+            "nullable": true
+          },
+          {
+            "name": "date_end",
+            "duckdb_type": "DATE",
+            "nullable": true
+          },
+          {
+            "name": "geo_id",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "geo_level",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "category_name",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "hierarchy_level",
+            "duckdb_type": "BIGINT",
+            "nullable": true
+          },
+          {
+            "name": "metric_id",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "value",
+            "duckdb_type": "DOUBLE",
+            "nullable": true
+          },
+          {
+            "name": "node_name",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "node_external_id",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          }
+        ],
+        "geo_breakdown": [
+          {
+            "geo_level": "global",
+            "distinct_geo_ids": 1,
+            "rows": 1006430
+          }
+        ],
+        "category_hierarchy_breakdown": [
+          {
+            "category_name": "onet",
+            "hierarchy_level": 0,
+            "distinct_nodes": 3331,
+            "rows": 417728
+          },
+          {
+            "category_name": "onet",
+            "hierarchy_level": 1,
+            "distinct_nodes": 943,
+            "rows": 146747
+          },
+          {
+            "category_name": "onet",
+            "hierarchy_level": 2,
+            "distinct_nodes": 245,
+            "rows": 48194
+          },
+          {
+            "category_name": "onet",
+            "hierarchy_level": 3,
+            "distinct_nodes": 37,
+            "rows": 10305
+          },
+          {
+            "category_name": "overall",
+            "hierarchy_level": 0,
+            "distinct_nodes": 1,
+            "rows": 364
+          },
+          {
+            "category_name": "request",
+            "hierarchy_level": 0,
+            "distinct_nodes": 991,
+            "rows": 176762
+          },
+          {
+            "category_name": "request",
+            "hierarchy_level": 1,
+            "distinct_nodes": 194,
+            "rows": 44741
+          },
+          {
+            "category_name": "request",
+            "hierarchy_level": 2,
+            "distinct_nodes": 20,
+            "rows": 6195
+          },
+          {
+            "category_name": "soc_occupation",
+            "hierarchy_level": 0,
+            "distinct_nodes": 775,
+            "rows": 148533
+          },
+          {
+            "category_name": "soc_occupation",
+            "hierarchy_level": 1,
+            "distinct_nodes": 22,
+            "rows": 6861
+          }
+        ],
+        "metrics": [
+          {
+            "metric_id": "ai_autonomy_mean",
+            "rows": 37220
+          },
+          {
+            "metric_id": "ai_education_years_mean",
+            "rows": 37219
+          },
+          {
+            "metric_id": "artifact_academic_paper_or_thesis_pct",
+            "rows": 9926
+          },
+          {
+            "metric_id": "artifact_advice_or_recommendation_pct",
+            "rows": 16494
+          },
+          {
+            "metric_id": "artifact_analysis_or_summary_pct",
+            "rows": 26020
+          },
+          {
+            "metric_id": "artifact_app_or_website_pct",
+            "rows": 12152
+          },
+          {
+            "metric_id": "artifact_audio_or_music_pct",
+            "rows": 10217
+          },
+          {
+            "metric_id": "artifact_blog_or_article_pct",
+            "rows": 10712
+          },
+          {
+            "metric_id": "artifact_chart_or_visualization_pct",
+            "rows": 11043
+          },
+          {
+            "metric_id": "artifact_code_fix_or_debug_pct",
+            "rows": 12742
+          },
+          {
+            "metric_id": "artifact_config_or_infra_pct",
+            "rows": 14667
+          },
+          {
+            "metric_id": "artifact_creative_writing_pct",
+            "rows": 10999
+          },
+          {
+            "metric_id": "artifact_data_or_spreadsheet_pct",
+            "rows": 23893
+          },
+          {
+            "metric_id": "artifact_document_or_report_pct",
+            "rows": 23189
+          },
+          {
+            "metric_id": "artifact_educational_material_pct",
+            "rows": 11507
+          },
+          {
+            "metric_id": "artifact_email_or_message_pct",
+            "rows": 16091
+          },
+          {
+            "metric_id": "artifact_explanation_or_answer_pct",
+            "rows": 23136
+          },
+          {
+            "metric_id": "artifact_game_or_interactive_pct",
+            "rows": 12433
+          },
+          {
+            "metric_id": "artifact_idea_or_brainstorm_pct",
+            "rows": 10765
+          },
+          {
+            "metric_id": "artifact_image_or_graphic_pct",
+            "rows": 11278
+          },
+          {
+            "metric_id": "artifact_marketing_or_social_content_pct",
+            "rows": 12781
+          },
+          {
+            "metric_id": "artifact_math_or_calculation_pct",
+            "rows": 11734
+          },
+          {
+            "metric_id": "artifact_ml_or_ai_system_pct",
+            "rows": 13411
+          },
+          {
+            "metric_id": "artifact_none_pct",
+            "rows": 26929
+          },
+          {
+            "metric_id": "artifact_other_pct",
+            "rows": 23124
+          },
+          {
+            "metric_id": "artifact_plan_or_strategy_pct",
+            "rows": 15203
+          },
+          {
+            "metric_id": "artifact_presentation_or_slides_pct",
+            "rows": 11082
+          },
+          {
+            "metric_id": "artifact_recipe_or_meal_plan_pct",
+            "rows": 10207
+          },
+          {
+            "metric_id": "artifact_resume_or_job_application_pct",
+            "rows": 10536
+          },
+          {
+            "metric_id": "artifact_script_or_snippet_pct",
+            "rows": 15259
+          },
+          {
+            "metric_id": "artifact_sql_or_database_query_pct",
+            "rows": 12005
+          },
+          {
+            "metric_id": "artifact_translation_pct",
+            "rows": 11242
+          },
+          {
+            "metric_id": "artifact_ui_or_design_mockup_pct",
+            "rows": 10354
+          },
+          {
+            "metric_id": "artifact_video_or_animation_pct",
+            "rows": 10900
+          },
+          {
+            "metric_id": "collaboration_bucket_augmentation_pct",
+            "rows": 22781
+          },
+          {
+            "metric_id": "collaboration_bucket_automation_pct",
+            "rows": 36685
+          },
+          {
+            "metric_id": "collaboration_directive_pct",
+            "rows": 36574
+          },
+          {
+            "metric_id": "collaboration_feedback_loop_pct",
+            "rows": 21928
+          },
+          {
+            "metric_id": "collaboration_learning_pct",
+            "rows": 16069
+          },
+          {
+            "metric_id": "collaboration_none_pct",
+            "rows": 18378
+          },
+          {
+            "metric_id": "collaboration_task_iteration_pct",
+            "rows": 18926
+          },
+          {
+            "metric_id": "collaboration_validation_pct",
+            "rows": 15437
+          },
+          {
+            "metric_id": "human_education_years_mean",
+            "rows": 37219
+          },
+          {
+            "metric_id": "human_only_ability_pct",
+            "rows": 36962
+          },
+          {
+            "metric_id": "human_only_time_mean",
+            "rows": 37198
+          },
+          {
+            "metric_id": "human_with_ai_time_mean",
+            "rows": 37207
+          },
+          {
+            "metric_id": "multitasking_pct",
+            "rows": 19693
+          },
+          {
+            "metric_id": "pct",
+            "rows": 39250
+          },
+          {
+            "metric_id": "usage_pct",
+            "rows": 7
+          },
+          {
+            "metric_id": "usage_per_capita_index",
+            "rows": 7
+          },
+          {
+            "metric_id": "use_case_coursework_pct",
+            "rows": 14989
+          },
+          {
+            "metric_id": "use_case_personal_pct",
+            "rows": 24590
+          },
+          {
+            "metric_id": "use_case_work_pct",
+            "rows": 36060
+          }
+        ]
+      },
+      "claude_code": {
+        "parquet_path": "data/parquet/economic_index/v1_0_claude_code.parquet",
+        "csv_size_bytes": 93058757,
+        "parquet_size_bytes": 2394474,
+        "rows": 620255,
+        "min_date_start": "2026-04-01",
+        "max_date_start": "2026-10-01",
+        "max_date_end": "2026-11-01",
+        "n_months": 7,
+        "distinct_geo_ids": 1,
+        "distinct_metrics": 53,
+        "null_values": 0,
+        "null_node_external_id": 0,
+        "schema": [
+          {
+            "name": "date_start",
+            "duckdb_type": "DATE",
+            "nullable": true
+          },
+          {
+            "name": "date_end",
+            "duckdb_type": "DATE",
+            "nullable": true
+          },
+          {
+            "name": "geo_id",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "geo_level",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "category_name",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "hierarchy_level",
+            "duckdb_type": "BIGINT",
+            "nullable": true
+          },
+          {
+            "name": "metric_id",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "value",
+            "duckdb_type": "DOUBLE",
+            "nullable": true
+          },
+          {
+            "name": "node_name",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "node_external_id",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          }
+        ],
+        "geo_breakdown": [
+          {
+            "geo_level": "global",
+            "distinct_geo_ids": 1,
+            "rows": 620255
+          }
+        ],
+        "category_hierarchy_breakdown": [
+          {
+            "category_name": "onet",
+            "hierarchy_level": 0,
+            "distinct_nodes": 2593,
+            "rows": 221979
+          },
+          {
+            "category_name": "onet",
+            "hierarchy_level": 1,
+            "distinct_nodes": 732,
+            "rows": 86424
+          },
+          {
+            "category_name": "onet",
+            "hierarchy_level": 2,
+            "distinct_nodes": 198,
+            "rows": 33231
+          },
+          {
+            "category_name": "onet",
+            "hierarchy_level": 3,
+            "distinct_nodes": 36,
+            "rows": 8558
+          },
+          {
+            "category_name": "overall",
+            "hierarchy_level": 0,
+            "distinct_nodes": 1,
+            "rows": 364
+          },
+          {
+            "category_name": "request",
+            "hierarchy_level": 0,
+            "distinct_nodes": 948,
+            "rows": 125419
+          },
+          {
+            "category_name": "request",
+            "hierarchy_level": 1,
+            "distinct_nodes": 190,
+            "rows": 36007
+          },
+          {
+            "category_name": "request",
+            "hierarchy_level": 2,
+            "distinct_nodes": 20,
+            "rows": 5718
+          },
+          {
+            "category_name": "soc_occupation",
+            "hierarchy_level": 0,
+            "distinct_nodes": 671,
+            "rows": 96035
+          },
+          {
+            "category_name": "soc_occupation",
+            "hierarchy_level": 1,
+            "distinct_nodes": 22,
+            "rows": 6520
+          }
+        ],
+        "metrics": [
+          {
+            "metric_id": "ai_autonomy_mean",
+            "rows": 29062
+          },
+          {
+            "metric_id": "ai_education_years_mean",
+            "rows": 29061
+          },
+          {
+            "metric_id": "artifact_academic_paper_or_thesis_pct",
+            "rows": 1375
+          },
+          {
+            "metric_id": "artifact_advice_or_recommendation_pct",
+            "rows": 8245
+          },
+          {
+            "metric_id": "artifact_analysis_or_summary_pct",
+            "rows": 16170
+          },
+          {
+            "metric_id": "artifact_app_or_website_pct",
+            "rows": 9128
+          },
+          {
+            "metric_id": "artifact_audio_or_music_pct",
+            "rows": 1285
+          },
+          {
+            "metric_id": "artifact_blog_or_article_pct",
+            "rows": 1536
+          },
+          {
+            "metric_id": "artifact_chart_or_visualization_pct",
+            "rows": 3731
+          },
+          {
+            "metric_id": "artifact_code_fix_or_debug_pct",
+            "rows": 9968
+          },
+          {
+            "metric_id": "artifact_config_or_infra_pct",
+            "rows": 11940
+          },
+          {
+            "metric_id": "artifact_creative_writing_pct",
+            "rows": 1154
+          },
+          {
+            "metric_id": "artifact_data_or_spreadsheet_pct",
+            "rows": 10733
+          },
+          {
+            "metric_id": "artifact_document_or_report_pct",
+            "rows": 19430
+          },
+          {
+            "metric_id": "artifact_educational_material_pct",
+            "rows": 2258
+          },
+          {
+            "metric_id": "artifact_email_or_message_pct",
+            "rows": 8968
+          },
+          {
+            "metric_id": "artifact_explanation_or_answer_pct",
+            "rows": 13955
+          },
+          {
+            "metric_id": "artifact_game_or_interactive_pct",
+            "rows": 1995
+          },
+          {
+            "metric_id": "artifact_idea_or_brainstorm_pct",
+            "rows": 2087
+          },
+          {
+            "metric_id": "artifact_image_or_graphic_pct",
+            "rows": 3453
+          },
+          {
+            "metric_id": "artifact_marketing_or_social_content_pct",
+            "rows": 2938
+          },
+          {
+            "metric_id": "artifact_math_or_calculation_pct",
+            "rows": 1224
+          },
+          {
+            "metric_id": "artifact_ml_or_ai_system_pct",
+            "rows": 3759
+          },
+          {
+            "metric_id": "artifact_none_pct",
+            "rows": 14230
+          },
+          {
+            "metric_id": "artifact_other_pct",
+            "rows": 4176
+          },
+          {
+            "metric_id": "artifact_plan_or_strategy_pct",
+            "rows": 11056
+          },
+          {
+            "metric_id": "artifact_presentation_or_slides_pct",
+            "rows": 3815
+          },
+          {
+            "metric_id": "artifact_recipe_or_meal_plan_pct",
+            "rows": 532
+          },
+          {
+            "metric_id": "artifact_resume_or_job_application_pct",
+            "rows": 2082
+          },
+          {
+            "metric_id": "artifact_script_or_snippet_pct",
+            "rows": 9867
+          },
+          {
+            "metric_id": "artifact_sql_or_database_query_pct",
+            "rows": 4105
+          },
+          {
+            "metric_id": "artifact_translation_pct",
+            "rows": 1389
+          },
+          {
+            "metric_id": "artifact_ui_or_design_mockup_pct",
+            "rows": 2535
+          },
+          {
+            "metric_id": "artifact_video_or_animation_pct",
+            "rows": 3029
+          },
+          {
+            "metric_id": "collaboration_bucket_augmentation_pct",
+            "rows": 21564
+          },
+          {
+            "metric_id": "collaboration_bucket_automation_pct",
+            "rows": 27868
+          },
+          {
+            "metric_id": "collaboration_directive_pct",
+            "rows": 27121
+          },
+          {
+            "metric_id": "collaboration_feedback_loop_pct",
+            "rows": 18313
+          },
+          {
+            "metric_id": "collaboration_learning_pct",
+            "rows": 13255
+          },
+          {
+            "metric_id": "collaboration_none_pct",
+            "rows": 10880
+          },
+          {
+            "metric_id": "collaboration_task_iteration_pct",
+            "rows": 17980
+          },
+          {
+            "metric_id": "collaboration_validation_pct",
+            "rows": 7681
+          },
+          {
+            "metric_id": "human_education_years_mean",
+            "rows": 29061
+          },
+          {
+            "metric_id": "human_only_ability_pct",
+            "rows": 29051
+          },
+          {
+            "metric_id": "human_only_time_mean",
+            "rows": 28978
+          },
+          {
+            "metric_id": "human_with_ai_time_mean",
+            "rows": 29042
+          },
+          {
+            "metric_id": "multitasking_pct",
+            "rows": 19827
+          },
+          {
+            "metric_id": "pct",
+            "rows": 32326
+          },
+          {
+            "metric_id": "usage_pct",
+            "rows": 7
+          },
+          {
+            "metric_id": "usage_per_capita_index",
+            "rows": 7
+          },
+          {
+            "metric_id": "use_case_coursework_pct",
+            "rows": 8700
+          },
+          {
+            "metric_id": "use_case_personal_pct",
+            "rows": 21200
+          },
+          {
+            "metric_id": "use_case_work_pct",
+            "rows": 27123
+          }
+        ]
+      }
+    },
+    "labor_market_impacts_2026_12": {
+      "job_exposure": {
+        "parquet_path": "data/parquet/economic_index/labor_job_exposure_2026_12.parquet",
+        "csv_size_bytes": 37231,
+        "parquet_size_bytes": 14240,
+        "rows": 756,
+        "schema": [
+          {
+            "name": "occ_code",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "title",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "observed_exposure",
+            "duckdb_type": "DOUBLE",
+            "nullable": true
+          }
+        ],
+        "null_counts": {
+          "occ_code": 0,
+          "title": 0,
+          "observed_exposure": 0
+        },
+        "summary": {
+          "min": 0.0,
+          "median": 0.0,
+          "avg": 0.0867,
+          "max": 0.7451,
+          "top_10_occupations": [
+            {
+              "occ_code": "15-1251",
+              "title": "Computer Programmers",
+              "observed_exposure": 0.7451
+            },
+            {
+              "occ_code": "43-9021",
+              "title": "Data Entry Keyers",
+              "observed_exposure": 0.7406
+            },
+            {
+              "occ_code": "43-4051",
+              "title": "Customer Service Representatives",
+              "observed_exposure": 0.7011
+            },
+            {
+              "occ_code": "15-1252",
+              "title": "Software Developers",
+              "observed_exposure": 0.6894
+            },
+            {
+              "occ_code": "15-1243",
+              "title": "Database Architects",
+              "observed_exposure": 0.6728
+            },
+            {
+              "occ_code": "29-2072",
+              "title": "Medical Records Specialists",
+              "observed_exposure": 0.6674
+            },
+            {
+              "occ_code": "41-3041",
+              "title": "Travel Agents",
+              "observed_exposure": 0.6597
+            },
+            {
+              "occ_code": "13-1161",
+              "title": "Market Research Analysts and Marketing Specialists",
+              "observed_exposure": 0.6483
+            },
+            {
+              "occ_code": "31-9094",
+              "title": "Medical Transcriptionists",
+              "observed_exposure": 0.6365
+            },
+            {
+              "occ_code": "41-4012",
+              "title": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+              "observed_exposure": 0.6279
+            }
+          ]
+        }
+      },
+      "task_penetration": {
+        "parquet_path": "data/parquet/economic_index/labor_task_penetration_2026_12.parquet",
+        "csv_size_bytes": 1890216,
+        "parquet_size_bytes": 561006,
+        "rows": 17998,
+        "schema": [
+          {
+            "name": "task",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "penetration",
+            "duckdb_type": "DOUBLE",
+            "nullable": true
+          }
+        ],
+        "null_counts": {
+          "task": 0,
+          "penetration": 0
+        },
+        "summary": {
+          "min": 0.0,
+          "median": 0.0,
+          "avg": 0.0749,
+          "max": 1.0,
+          "nonzero_tasks": 1518
+        }
+      },
+      "task_matches": {
+        "parquet_path": "data/parquet/economic_index/labor_task_matches_2026_12.parquet",
+        "csv_size_bytes": 4732263,
+        "parquet_size_bytes": 1186025,
+        "rows": 19530,
+        "schema": [
+          {
+            "name": "onetsoc_code_20_1",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "task_id_20_1",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "task_20_1",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "task_27_2",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "onetsoc_code_27_2",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "match",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          }
+        ],
+        "null_counts": {
+          "onetsoc_code_20_1": 0,
+          "task_id_20_1": 0,
+          "task_20_1": 0,
+          "task_27_2": 1109,
+          "onetsoc_code_27_2": 1109,
+          "match": 0
+        },
+        "match_type_counts": [
+          {
+            "match": "exact",
+            "count": 16687
+          },
+          {
+            "match": "unmatched",
+            "count": 1109
+          },
+          {
+            "match": "punctuation",
+            "count": 866
+          },
+          {
+            "match": "task_id",
+            "count": 441
+          },
+          {
+            "match": "embedding",
+            "count": 427
+          }
+        ]
+      }
+    },
+    "robot_exposure": {
+      "occupations": {
+        "parquet_path": "data/parquet/economic_index/robot_exposure_occupations.parquet",
+        "csv_size_bytes": 47761,
+        "parquet_size_bytes": 17370,
+        "rows": 923,
+        "schema": [
+          {
+            "name": "onetsoc_code",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "occupation_title",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "robot_exposure_index",
+            "duckdb_type": "DOUBLE",
+            "nullable": true
+          }
+        ],
+        "null_counts": {
+          "onetsoc_code": 0,
+          "occupation_title": 0,
+          "robot_exposure_index": 0
+        },
+        "summary": {
+          "min": 0.0,
+          "median": 0.1728,
+          "avg": 0.3947,
+          "max": 2.2235,
+          "top_10_occupations": [
+            {
+              "onetsoc_code": "53-3054.00",
+              "occupation_title": "Taxi Drivers",
+              "robot_exposure_index": 2.2235
+            },
+            {
+              "onetsoc_code": "45-2091.00",
+              "occupation_title": "Agricultural Equipment Operators",
+              "robot_exposure_index": 2.1277
+            },
+            {
+              "onetsoc_code": "53-3033.00",
+              "occupation_title": "Light Truck Drivers",
+              "robot_exposure_index": 2.0952
+            },
+            {
+              "onetsoc_code": "53-3053.00",
+              "occupation_title": "Shuttle Drivers and Chauffeurs",
+              "robot_exposure_index": 1.9737
+            },
+            {
+              "onetsoc_code": "53-7051.00",
+              "occupation_title": "Industrial Truck and Tractor Operators",
+              "robot_exposure_index": 1.9615
+            },
+            {
+              "onetsoc_code": "47-2071.00",
+              "occupation_title": "Paving, Surfacing, and Tamping Equipment Operators",
+              "robot_exposure_index": 1.8488
+            },
+            {
+              "onetsoc_code": "39-5093.00",
+              "occupation_title": "Shampooers",
+              "robot_exposure_index": 1.8462
+            },
+            {
+              "onetsoc_code": "53-7081.00",
+              "occupation_title": "Refuse and Recyclable Material Collectors",
+              "robot_exposure_index": 1.7976
+            },
+            {
+              "onetsoc_code": "53-3031.00",
+              "occupation_title": "Driver/Sales Workers",
+              "robot_exposure_index": 1.7463
+            },
+            {
+              "onetsoc_code": "53-7031.00",
+              "occupation_title": "Dredge Operators",
+              "robot_exposure_index": 1.6854
+            }
+          ]
+        }
+      },
+      "tasks": {
+        "parquet_path": "data/parquet/economic_index/robot_exposure_tasks.parquet",
+        "csv_size_bytes": 99520982,
+        "parquet_size_bytes": 25436498,
+        "rows": 18796,
+        "schema": [
+          {
+            "name": "onetsoc_code",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "occupation_title",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "task_id",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "task_statement",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "time_share",
+            "duckdb_type": "DOUBLE",
+            "nullable": true
+          },
+          {
+            "name": "physical",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "exposure_tier",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "reasoning",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "instances",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          },
+          {
+            "name": "sources",
+            "duckdb_type": "VARCHAR",
+            "nullable": true
+          }
+        ],
+        "null_counts": {
+          "onetsoc_code": 0,
+          "occupation_title": 0,
+          "task_id": 0,
+          "task_statement": 0,
+          "time_share": 0,
+          "physical": 0,
+          "exposure_tier": 11202,
+          "reasoning": 10770,
+          "instances": 10773,
+          "sources": 11203
+        },
+        "exposure_tier_counts": [
+          {
+            "physical": "Yes",
+            "exposure_tier": "E0",
+            "count": 2419
+          },
+          {
+            "physical": "Yes",
+            "exposure_tier": "E1",
+            "count": 3967
+          },
+          {
+            "physical": "Yes",
+            "exposure_tier": "E2",
+            "count": 1103
+          },
+          {
+            "physical": "Yes",
+            "exposure_tier": "E3",
+            "count": 105
+          },
+          {
+            "physical": "No",
+            "exposure_tier": "<empty>",
+            "count": 11202
+          }
+        ]
+      }
+    }
+  }
+}
